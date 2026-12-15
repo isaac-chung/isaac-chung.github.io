@@ -11,6 +11,7 @@ keywords: [Isaac Chung, AI, Research, ML, ML Scientist, Engineering, ML Engineer
 <center>
   <a class="icon-link" target="_blank" href="https://www.linkedin.com/in/isaac-chung/"><img src="icons/linkedin.svg"/></a>
   <a class="icon-link" target="_blank" href="https://github.com/isaac-chung"><img src="icons/github.svg"/></a>
+  <a class="icon-link" target="_blank" href="https://scholar.google.com/citations?user=AINXOBMAAAAJ&hl=en"><img src="icons/scholar.svg"/></a>
   <a class="icon-link" target="_blank" href="https://www.strava.com/athletes/17796761"><img src="icons/strava.svg"/></a>
   <a class="icon-link" target="_blank" href="mailto:chungisaac1217@gmail.com"><img src="icons/mail.svg"/></a>
 </center>
@@ -29,6 +30,7 @@ I work remotely in Europe, currently based in Tallinn, Estonia. In my spare time
 
 
 ## Papers
+* Adnan El Assadi, **Isaac Chung**, Deep Shah. [AUTOEMBED: Can Coding Agents Train Text Embedding Models?](https://arxiv.org/abs/2612.01133). The 2027 Conference of the European Chapter of the Association for Computational Linguistics (EACL), Main Conference, 2027.
 * Adnan El Assadi, Roman Solomatin, **Isaac Chung**, Chenghao Xiao, et al. [MVEB: Massive Video Embedding Benchmark](https://arxiv.org/abs/2606.14958). The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026. 
 * Adnan El Assadi, **Isaac Chung**, Roman Solomatin et al. [MAEB: Massive Audio Embedding Benchmark](https://arxiv.org/abs/2602.16008). The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track, 2026. 
 * Sahil Verma, ..., Roman Solomatin, **Isaac Chung**, Tom Aarsen, et al. [RTEB: An Overfitting-Resistant Benchmark for Embedding Model Evaluation](https://openreview.net/forum?id=ktfYzbgPfX). The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track, 2026.
